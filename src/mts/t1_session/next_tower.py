@@ -90,7 +90,7 @@ class Tables:
         return PIT(lk, lt, val=lv)
 
 
-# ----------------------------------------------------------------------------- baseline (SPEC §6.2)
+# ----------------------------------------------------------------------------- baseline
 def baselines(P: pd.DataFrame, T: Tables) -> pd.DataFrame:
     """Top-1 прогнозы baseline на момент finish. P: uid, cur, tq."""
     u, c, t = P.uid.to_numpy(), P.cur.to_numpy(), P.tq.to_numpy()
